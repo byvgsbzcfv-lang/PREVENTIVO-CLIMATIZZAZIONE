@@ -1,0 +1,1030 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Offerta Climatizzazione — Impianti Marras</title>
+  <style>
+    :root {
+      --bg: #f4f7fa;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+      --primary: #0284c7;
+      --primary-dark: #0369a1;
+      --primary-soft: #e0f2fe;
+      --accent: #0d9488;
+      --gold: #d97706;
+      --gold-soft: #fef3c7;
+      --ok: #15803d;
+      --ok-soft: #dcfce7;
+      --radius: 16px;
+      --shadow: 0 10px 28px -10px rgba(15, 23, 42, .08);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Barra superiore */
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      background: rgba(255, 255, 255, .94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+      padding: 12px 20px;
+      display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;
+    }
+    .brand-cluster { display: flex; align-items: center; gap: 12px; }
+    .logo-mark {
+      width: 40px; height: 40px; border-radius: 11px;
+      background: linear-gradient(135deg, #0f172a 0%, #0284c7 100%);
+      display: grid; place-items: center; color: #fff; flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, .28);
+    }
+    .brand-text strong { display: block; font-size: 15px; letter-spacing: -.01em; color: var(--ink); }
+    .brand-text span { display: block; font-size: 11px; color: var(--muted); }
+    .badge {
+      font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em;
+      padding: 4px 10px; border-radius: 999px; background: var(--primary-soft); color: var(--primary-dark);
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    button {
+      border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+      padding: 9px 14px; border-radius: 10px; font-size: 13px; font-weight: 600; cursor: pointer;
+      transition: all .15s ease;
+    }
+    button:hover { border-color: #cbd5e1; background: #f8fafc; }
+    button:active { transform: scale(.98); }
+    button.btn-dark { background: var(--ink); color: #fff; border-color: var(--ink); }
+    button.btn-brand {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #fff; border: none; box-shadow: 0 4px 14px rgba(2, 132, 199, .25);
+    }
+
+    /* Hero Architettonico */
+    .container { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
+    .hero {
+      margin-top: 20px; border-radius: 22px; overflow: hidden; position: relative;
+      background:
+        linear-gradient(105deg, rgba(15, 23, 42, .92) 0%, rgba(15, 23, 42, .72) 52%, rgba(2, 132, 199, .45) 100%),
+        url("https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+      color: #fff; padding: 30px 32px; box-shadow: var(--shadow);
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px;
+    }
+    .hero-left { max-width: 640px; }
+    .hero-tag {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em;
+      background: rgba(255, 255, 255, .14); border: 1px solid rgba(255, 255, 255, .2);
+      padding: 5px 12px; border-radius: 999px; margin-bottom: 12px;
+    }
+    .hero h1 { margin: 0 0 8px; font-size: clamp(22px, 3vw, 30px); line-height: 1.18; letter-spacing: -.02em; }
+    .hero p { margin: 0; font-size: 14px; color: #cbd5e1; }
+    .hero-company-box {
+      background: rgba(255, 255, 255, .1); backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, .18); border-radius: 14px;
+      padding: 14px 18px; font-size: 12px; color: #e2e8f0; min-width: 240px;
+    }
+    .hero-company-box strong { display: block; color: #fff; font-size: 14px; margin-bottom: 4px; }
+
+    /* Griglia Principale */
+    main {
+      display: grid; grid-template-columns: 1.55fr .95fr; gap: 22px;
+      margin: 22px auto 54px;
+    }
+    @media (max-width: 940px) { main { grid-template-columns: 1fr; } }
+
+    .card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+      padding: 22px; margin-bottom: 18px; box-shadow: var(--shadow);
+    }
+    .card-header {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line);
+    }
+    .card-title { display: flex; align-items: center; gap: 10px; }
+    .icon-box {
+      width: 34px; height: 34px; border-radius: 9px; background: var(--primary-soft); color: var(--primary-dark);
+      display: grid; place-items: center; flex-shrink: 0;
+    }
+    h2 { margin: 0; font-size: 17px; letter-spacing: -.01em; }
+    h3 { margin: 0 0 10px; font-size: 15px; }
+
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    @media (max-width: 680px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
+
+    label {
+      display: block; font-size: 11px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: .04em; color: var(--muted); margin-bottom: 5px;
+    }
+    input, textarea, select {
+      width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px;
+      font: inherit; font-size: 14px; color: var(--ink); background: #fff;
+    }
+    input:focus, textarea:focus, select:focus { outline: 2px solid var(--primary-soft); border-color: var(--primary); }
+
+    /* Visual Banner Contesto */
+    .context-strip {
+      position: relative; border-radius: 14px; overflow: hidden; padding: 18px 20px; margin-bottom: 16px;
+      background:
+        linear-gradient(90deg, rgba(15, 23, 42, .85) 0%, rgba(15, 23, 42, .45) 100%),
+        url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=80") center/cover no-repeat;
+      color: #fff; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .context-strip strong { display: block; font-size: 15px; }
+    .context-strip span { font-size: 12px; color: #e2e8f0; }
+
+    /* Tabella Macchine & Matricole + 5 Opere */
+    .spec-row {
+      display: grid; grid-template-columns: 1.4fr 1fr auto; gap: 8px; align-items: center;
+      padding: 8px 0; border-bottom: 1px dashed var(--line);
+    }
+    .spec-row:last-child { border-bottom: none; }
+    @media (max-width: 600px) { .spec-row { grid-template-columns: 1fr; } }
+
+    .work-slot {
+      display: flex; align-items: center; gap: 10px; margin-bottom: 8px;
+    }
+    .work-num {
+      width: 24px; height: 24px; border-radius: 50%; background: var(--primary-soft);
+      color: var(--primary-dark); font-size: 12px; font-weight: 800;
+      display: grid; place-items: center; flex-shrink: 0;
+    }
+
+    /* 3 Pacchetti Selezionabili dal Cliente */
+    .tiers-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    @media (max-width: 760px) { .tiers-grid { grid-template-columns: 1fr; } }
+
+    .tier-card {
+      position: relative; border: 2px solid var(--line); border-radius: 16px; padding: 16px;
+      cursor: pointer; transition: all .18s ease; background: #fff;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .tier-card:hover { border-color: #93c5fd; transform: translateY(-2px); }
+    .tier-card.selected {
+      border-color: var(--primary); background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 100%);
+      box-shadow: 0 10px 24px -10px rgba(2, 132, 199, .35);
+    }
+    .tier-ribbon {
+      position: absolute; top: -11px; right: 12px;
+      background: linear-gradient(135deg, var(--gold), #f59e0b); color: #fff;
+      font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: .05em;
+      padding: 3px 9px; border-radius: 999px;
+    }
+    .tier-ribbon.pro { background: linear-gradient(135deg, #0f172a, #0284c7); }
+    .tier-name { font-size: 16px; font-weight: 800; margin: 4px 0; }
+    .tier-price { font-size: 22px; font-weight: 900; color: var(--primary-dark); margin: 6px 0; }
+    .tier-finance {
+      font-size: 12px; font-weight: 700; color: var(--accent); background: #f0fdfa;
+      border: 1px solid #ccfbf1; padding: 6px 8px; border-radius: 8px; margin: 6px 0;
+    }
+    .tier-list { list-style: none; padding: 0; margin: 10px 0 0; font-size: 12.5px; color: var(--muted); }
+    .tier-list li { padding: 4px 0 4px 18px; position: relative; }
+    .tier-list li::before { content: "✓"; position: absolute; left: 0; color: var(--ok); font-weight: 800; }
+
+    /* Optional Selezionabili */
+    .opt-card {
+      border: 1.5px solid var(--line); border-radius: 14px; padding: 14px 16px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      margin-bottom: 10px; cursor: pointer; transition: all .15s ease;
+    }
+    .opt-card.active { border-color: var(--primary); background: #f8fafc; }
+    .opt-card.included-lock { border-color: #bbf7d0; background: #f0fdf4; cursor: default; }
+    .opt-left { display: flex; align-items: flex-start; gap: 12px; }
+    .opt-left input[type="checkbox"] { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--primary); cursor: pointer; }
+    .opt-title { font-weight: 700; font-size: 14px; display: block; }
+    .opt-desc { font-size: 12.5px; color: var(--muted); display: block; }
+    .opt-price { font-weight: 800; font-size: 15px; white-space: nowrap; color: var(--ink); }
+
+    /* Riepilogo & Firma */
+    .sticky-col { position: sticky; top: 76px; }
+    .sum-line { display: flex; justify-content: space-between; align-items: center; margin: 8px 0; font-size: 14px; color: var(--muted); }
+    .sum-line strong { color: var(--ink); }
+    .sum-total {
+      margin-top: 14px; padding-top: 14px; border-top: 2px solid var(--ink);
+      display: flex; justify-content: space-between; align-items: baseline;
+    }
+    .sum-total span:first-child { font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; }
+    .sum-total span:last-child { font-size: 26px; font-weight: 900; color: var(--primary-dark); }
+
+    .pay-split {
+      margin-top: 12px; background: #f8fafc; border: 1px solid var(--line); border-radius: 12px;
+      padding: 12px; font-size: 12.5px;
+    }
+    .pay-split div { display: flex; justify-content: space-between; margin: 4px 0; }
+
+    /* Area Firma */
+    .sig-box {
+      border: 1.5px dashed #94a3b8; border-radius: 12px; background: #f8fafc;
+      position: relative; overflow: hidden; touch-action: none;
+    }
+    canvas#sigCanvas { width: 100%; height: 130px; display: block; cursor: crosshair; }
+    .sig-hint {
+      position: absolute; bottom: 8px; left: 12px; font-size: 11px; color: #94a3b8; pointer-events: none;
+    }
+
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+    .share-row { display: flex; gap: 6px; margin-top: 6px; }
+    .feedback { font-size: 12.5px; font-weight: 700; color: var(--ok); margin-top: 10px; min-height: 18px; }
+
+    /* Restrizioni Modalità Cliente */
+    .client-mode .editor-only { display: none !important; }
+    .readonly-text {
+      padding: 6px 0; font-size: 14px; color: var(--ink); font-weight: 500;
+    }
+
+    @media print {
+      .topbar, .editor-only, .no-print { display: none !important; }
+      body { background: #fff; }
+      main { display: block; }
+      .card, .hero { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOPBAR -->
+  <header class="topbar">
+    <div class="brand-cluster">
+      <div class="logo-mark" aria-hidden="true">
+        <!-- Icona vettoriale clima / flussi d'aria -->
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2v20M2 12h20M4.93 4.93l14.14 14.14M19.07 4.93L4.93 19.07"/>
+          <circle cx="12" cy="12" r="3" fill="#0284c7" stroke="#fff"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <strong>IMPIANTI MARRAS</strong>
+        <span>Climatizzazione &amp; Comfort Residenziale · P.IVA 06255790013</span>
+      </div>
+      <span class="badge" id="badgeQuoteId">PREV-2026-001</span>
+      <span class="badge" id="badgeMode" style="background:#f1f5f9;color:#0f172a">Editor</span>
+    </div>
+
+    <div class="actions">
+      <button class="editor-only" onclick="setClientMode(true)">Anteprima Cliente</button>
+      <button id="btnExitClient" style="display:none" onclick="setClientMode(false)">Torna a Editor</button>
+      <button class="btn-brand editor-only" onclick="copyClientLink()">Copia Link Cliente</button>
+      <button class="btn-dark" onclick="window.print()">Stampa / Salva PDF</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <div class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <div class="hero-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Installazione Certificata F-Gas · Efficienza Energetica
+        </div>
+        <h1>Proposta Impianto di Climatizzazione</h1>
+        <p>Fornitura, installazione a regola d'arte e collaudo certificato per il massimo comfort termico e acustico della tua abitazione.</p>
+      </div>
+      <div class="hero-company-box">
+        <strong>Impianti Marras</strong>
+        Strada Genova 66, Moncalieri (TO)<br/>
+        P.IVA: 06255790013<br/>
+        Email: Info@impiantimarras.it<br/>
+        Validità offerta: <span id="heroValidDays">10 giorni</span> (fino al <strong style="display:inline" id="heroValidDate">—</strong>)
+      </div>
+    </section>
+
+    <main>
+      <!-- COLONNA SINISTRA -->
+      <div>
+        <!-- 1. DATI CLIENTE E OFFERTA -->
+        <section class="card">
+          <div class="card-header">
+            <div class="card-title">
+              <div class="icon-box">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </div>
+              <h2>Dati Cliente &amp; Riferimenti Offerta</h2>
+            </div>
+            <span style="font-size:12px;color:var(--muted)" id="lblRevision">Rev. 1</span>
+          </div>
+
+          <div class="grid-2">
+            <div>
+              <label>Numero Preventivo</label>
+              <input id="quoteId" oninput="updateFromEditor()" />
+            </div>
+            <div>
+              <label>Data Emissione (Validità 10 gg)</label>
+              <input type="date" id="issueDate" oninput="updateFromEditor()" />
+            </div>
+            <div>
+              <label>Nome e Cognome Cliente</label>
+              <input id="clientName" oninput="updateFromEditor()" />
+            </div>
+            <div>
+              <label>Email Cliente</label>
+              <input type="email" id="clientEmail" oninput="updateFromEditor()" />
+            </div>
+            <div>
+              <label>Telefono Cliente</label>
+              <input id="clientPhone" oninput="updateFromEditor()" />
+            </div>
+            <div>
+              <label>Indirizzo Installazione</label>
+              <input id="siteAddress" oninput="updateFromEditor()" />
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. FORNITURA MACCHINE, MATRICOLE & OPERE COMPLEMENTARI -->
+        <section class="card">
+          <div class="card-header">
+            <div class="card-title">
+              <div class="icon-box">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="8" rx="2"/><path d="M6 12v4M18 12v4M8 20h8"/></svg>
+              </div>
+              <h2>Fornitura Apparecchiature &amp; Opere Complementari</h2>
+            </div>
+            <button class="editor-only" onclick="addMachine()">+ Aggiungi Macchina</button>
+          </div>
+
+          <div class="context-strip">
+            <div>
+              <strong>Tecnologia Inverter Pompa di Calore</strong>
+              <span>Bassa rumorosità, controllo smart e posa certificata secondo normativa F-Gas.</span>
+            </div>
+            <span class="badge" style="background:rgba(255,255,255,.9);color:#0f172a">IVA Agevolata 10%</span>
+          </div>
+
+          <h3>Apparecchiature Fornite (Modelli &amp; Matricole)</h3>
+          <div id="machinesList"></div>
+
+          <h3 style="margin-top:18px">Opere Complementari per la Realizzazione dell'Impianto</h3>
+          <div id="worksList"></div>
+
+          <!-- Prezzo Totale & Sconto (SOLO EDITOR) -->
+          <div class="editor-only" style="margin-top:18px;padding-top:14px;border-top:1px solid var(--line)">
+            <div class="grid-2">
+              <div>
+                <label>Prezzo Base Impianto (Imponibile €)</label>
+                <input type="number" id="basePlantPrice" min="0" step="10" oninput="updateFromEditor()" />
+              </div>
+              <div>
+                <label>Sconto Riservato (%) — Visibile solo a te</label>
+                <input type="number" id="editorDiscountPct" min="0" max="100" step="0.5" oninput="updateFromEditor()" />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. SCELTA PACCHETTO (3 FORMULE SELEZIONABILI DAL CLIENTE) -->
+        <section class="card">
+          <div class="card-header">
+            <div class="card-title">
+              <div class="icon-box">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+              <h2>1. Scegli la Formula di Acquisto e Assistenza</h2>
+            </div>
+          </div>
+
+          <!-- Configurazione sovrapprezzi pacchetti (SOLO EDITOR) -->
+          <div class="editor-only grid-3" style="margin-bottom:14px;background:#f8fafc;padding:12px;border-radius:12px;border:1px solid var(--line)">
+            <div>
+              <label>Extra Pacchetto Base (€)</label>
+              <input type="number" id="tierBaseExtra" step="10" oninput="updateFromEditor()" />
+            </div>
+            <div>
+              <label>Extra Pacchetto Più Scelto (€)</label>
+              <input type="number" id="tierPopularExtra" step="10" oninput="updateFromEditor()" />
+            </div>
+            <div>
+              <label>Extra Pacchetto PRO (€)</label>
+              <input type="number" id="tierProExtra" step="10" oninput="updateFromEditor()" />
+            </div>
+          </div>
+
+          <div class="tiers-grid" id="tiersContainer"></div>
+        </section>
+
+        <!-- 4. OPTIONAL SELEZIONABILI DAL CLIENTE -->
+        <section class="card">
+          <div class="card-header">
+            <div class="card-title">
+              <div class="icon-box">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              </div>
+              <h2>2. Aggiungi Optional Dedicati</h2>
+            </div>
+          </div>
+          <div id="optionsContainer"></div>
+        </section>
+      </div>
+
+      <!-- COLONNA DESTRA: RIEPILOGO, FIRMA E ACCETTAZIONE -->
+      <aside class="sticky-col">
+        <section class="card">
+          <div class="card-header">
+            <div class="card-title">
+              <div class="icon-box">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </div>
+              <h2>Riepilogo Offerta</h2>
+            </div>
+          </div>
+
+          <div class="sum-line">
+            <span>Formula selezionata</span>
+            <strong id="sumTierLabel">Base</strong>
+          </div>
+          <div class="sum-line">
+            <span>Impianto e opere</span>
+            <strong id="sumPlantNet">0,00 €</strong>
+          </div>
+          <div class="sum-line">
+            <span>Optional aggiuntivi</span>
+            <strong id="sumOptNet">0,00 €</strong>
+          </div>
+          <div class="sum-line">
+            <span>Totale Imponibile</span>
+            <strong id="sumNet">0,00 €</strong>
+          </div>
+          <div class="sum-line">
+            <span>IVA Agevolata (10%)</span>
+            <strong id="sumVat">0,00 €</strong>
+          </div>
+
+          <div class="sum-total">
+            <span>Totale Finito</span>
+            <span id="sumGross">0,00 €</span>
+          </div>
+
+          <div id="financeSummaryBox" class="tier-finance" style="display:none;margin-top:12px"></div>
+
+          <div class="pay-split">
+            <strong style="display:block;margin-bottom:4px;color:var(--ink)">Modalità di Pagamento Standard</strong>
+            <div><span>50% all'accettazione preventivo:</span><strong id="payDeposit">0,00 €</strong></div>
+            <div><span>50% al saldo / collaudo:</span><strong id="payBalance">0,00 €</strong></div>
+          </div>
+
+          <!-- FIRMA E ACCETTAZIONE CLIENTE -->
+          <div style="margin-top:18px;padding-top:16px;border-top:1px solid var(--line)">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+              <label style="margin:0">3. Firma del Cliente per Accettazione</label>
+              <button type="button" class="no-print" style="padding:4px 8px;font-size:11px" onclick="clearSignature()">Pulisci firma</button>
+            </div>
+            <div class="sig-box">
+              <canvas id="sigCanvas" width="420" height="130"></canvas>
+              <span class="sig-hint" id="sigHint">Firma qui con il dito o il mouse</span>
+            </div>
+
+            <div style="margin-top:10px">
+              <label>Note o preferenze installazione (opzionale)</label>
+              <input id="clientNotes" placeholder="Es. Preferenza fascia oraria o modalità pagamento..." />
+            </div>
+
+            <button type="button" class="btn-brand no-print" style="width:100%;margin-top:14px;padding:13px;font-size:15px" onclick="acceptQuote()">
+              ✓ Accetta Preventivo e Invia Copia
+            </button>
+            <div class="feedback" id="statusMsg"></div>
+          </div>
+
+          <!-- PANNELLO CONTROLLO EDITOR (NASCOSTO AL CLIENTE) -->
+          <div class="editor-only" style="margin-top:18px;padding-top:16px;border-top:2px dashed var(--line)">
+            <h3>Strumenti Impianti Marras (Solo Editor)</h3>
+            <label>Link Editor (salvalo nei preferiti)</label>
+            <div class="share-row">
+              <input id="urlEditor" class="mono" readonly />
+              <button onclick="copyField('urlEditor')">Copia</button>
+            </div>
+
+            <label style="margin-top:10px">Link Cliente (sola scelta pacchetti, optional e firma)</label>
+            <div class="share-row">
+              <input id="urlClient" class="mono" readonly />
+              <button onclick="copyField('urlClient')">Copia</button>
+            </div>
+
+            <label style="margin-top:10px">Webhook invio automatico PDF/Email (opzionale)</label>
+            <input id="webhookUrl" class="mono" placeholder="https://hook.eu1.make.com/..." oninput="updateFromEditor()" />
+          </div>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'impianti_marras_clima_v1';
+    const TARGET_EMAIL = 'Info@impiantimarras.it';
+
+    const DEFAULT_STATE = {
+      quoteId: "PREV-2026-001",
+      issueDate: new Date().toISOString().slice(0, 10),
+      clientName: "Mario Rossi",
+      clientEmail: "cliente@esempio.it",
+      clientPhone: "+39 333 0000000",
+      siteAddress: "Moncalieri (TO)",
+      version: 1,
+      basePlantPrice: 2450,
+      editorDiscountPct: 0,
+      selectedTier: "popular",
+      tierExtras: {
+        base: 0,
+        popular: 290,
+        pro: 490
+      },
+      machines: [
+        { model: "Unità Esterna Multisplit Inverter Pompa di Calore", serial: "MATR-EXT-2026-01" },
+        { model: "Unità Interna Split Parete Zona Giorno 12.000 BTU", serial: "MATR-INT-2026-02" },
+        { model: "Unità Interna Split Parete Zona Notte 9.000 BTU", serial: "MATR-INT-2026-03" }
+      ],
+      works: [
+        "Predisposizione linee frigorifere in rame coibentato e cavi di collegamento",
+        "Foratura muratura perimetrale con carotatrice e sigillatura termica",
+        "Posa staffe antivibranti e scarico condensa a caduta",
+        "Collegamento elettrico dedicato con protezione magnetotermica",
+        "Pressurizzazione con azoto, vuoto circuito, collaudo e dichiarazione F-Gas"
+      ],
+      options: [
+        {
+          id: "cover",
+          title: "Copertura estetica per unità esterna",
+          desc: "Guscio architettonico verniciato a polvere anti-intemperie ad alta aerazione.",
+          price: 220,
+          selected: false
+        },
+        {
+          id: "warranty",
+          title: "Estensione di garanzia +2 anni",
+          desc: "Copertura totale su ricambi e manodopera per 24 mesi aggiuntivi.",
+          price: 180,
+          selected: false
+        },
+        {
+          id: "enea",
+          title: "Pratica ENEA per detrazioni fiscali",
+          desc: "Compilazione, asseverazione dati tecnici e invio telematico portale ENEA.",
+          price: 120,
+          selected: false
+        }
+      ],
+      webhookUrl: ""
+    };
+
+    let state = loadState();
+    let isClientMode = new URLSearchParams(location.search).get('view') === 'client';
+    let hasSigned = false;
+
+    function loadState() {
+      const hash = location.hash || '';
+      if (hash.startsWith('#offer=')) {
+        try {
+          const raw = decodeURIComponent(escape(atob(hash.slice(7))));
+          return { ...structuredClone(DEFAULT_STATE), ...JSON.parse(raw) };
+        } catch (e) {}
+      }
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) return { ...structuredClone(DEFAULT_STATE), ...JSON.parse(saved) };
+      } catch (e) {}
+      return structuredClone(DEFAULT_STATE);
+    }
+
+    function encodeState(obj) {
+      return btoa(unescape(encodeURIComponent(JSON.stringify(obj))));
+    }
+
+    function eur(n) {
+      return (Number(n) || 0).toLocaleString('it-IT', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' €';
+    }
+
+    function esc(s) {
+      return String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+    }
+
+    function calcValidUntil(issueIso) {
+      const d = issueIso ? new Date(issueIso + 'T12:00:00') : new Date();
+      d.setDate(d.getDate() + 10);
+      return d.toLocaleDateString('it-IT');
+    }
+
+    function calcMonthlyRate(principalGross) {
+      // Simulazione finanziamento 60 mesi al TAN 5%
+      const r = 0.05 / 12;
+      const n = 60;
+      return principalGross * (r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+    }
+
+    function computeNumbers() {
+      const rawPlant = Math.max(0, Number(state.basePlantPrice) || 0);
+      const discPct = Math.min(100, Math.max(0, Number(state.editorDiscountPct) || 0));
+      const discountedPlant = rawPlant * (1 - discPct / 100);
+      const tierExtra = Number(state.tierExtras[state.selectedTier]) || 0;
+      const plantWithTierNet = discountedPlant + tierExtra;
+
+      // Calcolo optional (se già inclusi nel pacchetto scelto non vengono riaddebitati)
+      const optNet = state.options.reduce((sum, opt) => {
+        if (isOptionIncludedInTier(opt.id, state.selectedTier)) return sum;
+        return sum + (opt.selected ? (Number(opt.price) || 0) : 0);
+      }, 0);
+
+      const totalNet = plantWithTierNet + optNet;
+      const vat = totalNet * 0.10;
+      const gross = totalNet + vat;
+      const monthly = calcMonthlyRate(gross);
+
+      return { plantWithTierNet, optNet, totalNet, vat, gross, monthly };
+    }
+
+    function isOptionIncludedInTier(optId, tierKey) {
+      if (tierKey === 'popular' && optId === 'enea') return true;
+      if (tierKey === 'pro' && (optId === 'enea' || optId === 'warranty')) return true;
+      return false;
+    }
+
+    function renderAll() {
+      document.getElementById('badgeQuoteId').textContent = state.quoteId;
+      document.getElementById('lblRevision').textContent = `Rev. ${state.version}`;
+      document.getElementById('heroValidDate').textContent = calcValidUntil(state.issueDate);
+
+      // Campi anagrafici
+      ['quoteId', 'issueDate', 'clientName', 'clientEmail', 'clientPhone', 'siteAddress'].forEach(k => {
+        const el = document.getElementById(k);
+        if (el) {
+          el.value = state[k] ?? '';
+          el.readOnly = isClientMode;
+        }
+      });
+
+      if (!isClientMode) {
+        document.getElementById('basePlantPrice').value = state.basePlantPrice;
+        document.getElementById('editorDiscountPct').value = state.editorDiscountPct;
+        document.getElementById('tierBaseExtra').value = state.tierExtras.base;
+        document.getElementById('tierPopularExtra').value = state.tierExtras.popular;
+        document.getElementById('tierProExtra').value = state.tierExtras.pro;
+        document.getElementById('webhookUrl').value = state.webhookUrl || '';
+      }
+
+      // Render Macchine & Matricole
+      const mList = document.getElementById('machinesList');
+      mList.innerHTML = '';
+      state.machines.forEach((m, idx) => {
+        const row = document.createElement('div');
+        row.className = 'spec-row';
+        if (isClientMode) {
+          row.innerHTML = `
+            <div class="readonly-text"><strong>${esc(m.model)}</strong></div>
+            <div class="readonly-text mono" style="color:var(--muted)">Matricola: ${esc(m.serial || 'Da assegnare')}</div>
+            <div></div>
+          `;
+        } else {
+          row.innerHTML = `
+            <input placeholder="Modello / Descrizione macchina" value="${esc(m.model)}" oninput="editMachine(${idx},'model',this.value)" />
+            <input class="mono" placeholder="Matricola / Seriale" value="${esc(m.serial)}" oninput="editMachine(${idx},'serial',this.value)" />
+            <button title="Rimuovi" onclick="removeMachine(${idx})">✕</button>
+          `;
+        }
+        mList.appendChild(row);
+      });
+
+      // Render 5 Opere Complementari
+      const wList = document.getElementById('worksList');
+      wList.innerHTML = '';
+      for (let i = 0; i < 5; i++) {
+        const val = state.works[i] ?? '';
+        if (isClientMode && !val.trim()) continue;
+        const div = document.createElement('div');
+        div.className = 'work-slot';
+        div.innerHTML = `
+          <span class="work-num">${i + 1}</span>
+          ${isClientMode
+            ? `<div class="readonly-text">${esc(val)}</div>`
+            : `<input placeholder="Opera complementare ${i + 1}..." value="${esc(val)}" oninput="editWork(${i}, this.value)" />`
+          }
+        `;
+        wList.appendChild(div);
+      }
+
+      // Calcoli base per mostrare i prezzi nei 3 pacchetti
+      const discountedPlant = (Number(state.basePlantPrice) || 0) * (1 - (Number(state.editorDiscountPct) || 0) / 100);
+      const tiersDef = [
+        {
+          key: 'base',
+          name: 'Pacchetto Base',
+          ribbon: '',
+          net: discountedPlant + (Number(state.tierExtras.base) || 0),
+          finance: false,
+          features: [
+            'Fornitura completa apparecchiature',
+            'Installazione certificata a regola d\'arte',
+            'Pratiche di certificazione e dichiarazione F-Gas'
+          ]
+        },
+        {
+          key: 'popular',
+          name: 'Pacchetto Più Scelto',
+          ribbon: 'Più scelto',
+          net: discountedPlant + (Number(state.tierExtras.popular) || 0),
+          finance: true,
+          features: [
+            'Tutto ciò che è nel Pacchetto Base',
+            'Pratica ENEA per detrazioni inclusa',
+            'Priorità nelle chiamate di intervento assistenza',
+            'Prima manutenzione ordinaria inclusa'
+          ]
+        },
+        {
+          key: 'pro',
+          name: 'Pacchetto PRO',
+          ribbon: 'Top Protection',
+          ribbonClass: 'pro',
+          net: discountedPlant + (Number(state.tierExtras.pro) || 0),
+          finance: true,
+          features: [
+            'Tutto ciò che è nel Più Scelto + Pratica ENEA',
+            'Pronto intervento assistenza garantito in 24h',
+            'Estensione di garanzia di 2 anni inclusa',
+            'Prima manutenzione ordinaria inclusa'
+          ]
+        }
+      ];
+
+      const tCont = document.getElementById('tiersContainer');
+      tCont.innerHTML = '';
+      tiersDef.forEach(t => {
+        const grossTier = t.net * 1.10;
+        const rate60 = calcMonthlyRate(grossTier);
+        const isSel = state.selectedTier === t.key;
+        const card = document.createElement('div');
+        card.className = `tier-card ${isSel ? 'selected' : ''}`;
+        card.onclick = () => selectTier(t.key);
+        card.innerHTML = `
+          ${t.ribbon ? `<span class="tier-ribbon ${t.ribbonClass || ''}">${t.ribbon}</span>` : ''}
+          <div>
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <span class="tier-name">${t.name}</span>
+              <input type="radio" name="tierRadio" ${isSel ? 'checked' : ''} style="width:18px;height:18px;accent-color:var(--primary)" />
+            </div>
+            <div class="tier-price">${eur(grossTier)} <span style="font-size:11px;font-weight:600;color:var(--muted)">IVA incl.</span></div>
+            ${t.finance
+              ? `<div class="tier-finance">Oppure simulazione finanziamento: <strong>${eur(rate60)}/mese</strong> × 60 mesi (TAN ~5%)</div>`
+              : `<div style="font-size:12px;color:var(--muted);margin:6px 0">Soluzione essenziale chiavi in mano</div>`
+            }
+            <ul class="tier-list">
+              ${t.features.map(f => `<li>${f}</li>`).join('')}
+            </ul>
+          </div>
+        `;
+        tCont.appendChild(card);
+      });
+
+      // Render Optional Selezionabili
+      const oCont = document.getElementById('optionsContainer');
+      oCont.innerHTML = '';
+      state.options.forEach((opt, idx) => {
+        const included = isOptionIncludedInTier(opt.id, state.selectedTier);
+        const div = document.createElement('div');
+        div.className = `opt-card ${included ? 'included-lock' : (opt.selected ? 'active' : '')}`;
+        div.onclick = (e) => {
+          if (included || e.target.tagName === 'INPUT' && e.target.type === 'number') return;
+          toggleOption(idx);
+        };
+        div.innerHTML = `
+          <div class="opt-left">
+            <input type="checkbox" ${included || opt.selected ? 'checked' : ''} ${included ? 'disabled' : ''} onclick="event.stopPropagation(); toggleOption(${idx})" />
+            <div>
+              <span class="opt-title">${esc(opt.title)}</span>
+              <span class="opt-desc">${esc(opt.desc)}</span>
+            </div>
+          </div>
+          <div style="text-align:right">
+            ${included
+              ? `<span class="badge" style="background:var(--ok-soft);color:var(--ok)">Incluso nel pacchetto</span>`
+              : (!isClientMode
+                  ? `<input type="number" step="10" value="${opt.price}" style="width:92px;text-align:right;font-weight:700" onclick="event.stopPropagation()" oninput="editOptionPrice(${idx}, this.value)" />`
+                  : `<span class="opt-price">+ ${eur(opt.price * 1.10)}</span>`
+                )
+            }
+          </div>
+        `;
+        oCont.appendChild(div);
+      });
+
+      // Riepilogo Numerico
+      const nums = computeNumbers();
+      const tierNames = { base: 'Pacchetto Base', popular: 'Pacchetto Più Scelto', pro: 'Pacchetto PRO' };
+      document.getElementById('sumTierLabel').textContent = tierNames[state.selectedTier];
+      document.getElementById('sumPlantNet').textContent = eur(nums.plantWithTierNet);
+      document.getElementById('sumOptNet').textContent = eur(nums.optNet);
+      document.getElementById('sumNet').textContent = eur(nums.totalNet);
+      document.getElementById('sumVat').textContent = eur(nums.vat);
+      document.getElementById('sumGross').textContent = eur(nums.gross);
+
+      document.getElementById('payDeposit').textContent = eur(nums.gross * 0.5);
+      document.getElementById('payBalance').textContent = eur(nums.gross * 0.5);
+
+      const finBox = document.getElementById('financeSummaryBox');
+      if (state.selectedTier === 'popular' || state.selectedTier === 'pro') {
+        finBox.style.display = 'block';
+        finBox.innerHTML = `Opzione Finanziamento 60 mesi (TAN ~5%): <strong>${eur(nums.monthly)} / mese</strong>`;
+      } else {
+        finBox.style.display = 'none';
+      }
+
+      // Aggiornamento link condivisione (solo in Editor)
+      if (!isClientMode) {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        const base = location.origin && location.origin !== 'null'
+          ? location.origin + location.pathname
+          : location.href.split('#')[0].split('?')[0];
+        document.getElementById('urlEditor').value = base;
+        document.getElementById('urlClient').value = `${base}?view=client#offer=${encodeState(state)}`;
+      }
+    }
+
+    // Azioni Editor
+    function updateFromEditor() {
+      if (isClientMode) return;
+      ['quoteId', 'issueDate', 'clientName', 'clientEmail', 'clientPhone', 'siteAddress'].forEach(k => {
+        state[k] = document.getElementById(k).value;
+      });
+      state.basePlantPrice = Number(document.getElementById('basePlantPrice').value) || 0;
+      state.editorDiscountPct = Number(document.getElementById('editorDiscountPct').value) || 0;
+      state.tierExtras.base = Number(document.getElementById('tierBaseExtra').value) || 0;
+      state.tierExtras.popular = Number(document.getElementById('tierPopularExtra').value) || 0;
+      state.tierExtras.pro = Number(document.getElementById('tierProExtra').value) || 0;
+      state.webhookUrl = document.getElementById('webhookUrl').value.trim();
+      state.version++;
+      renderAll();
+    }
+
+    function editMachine(idx, field, val) {
+      state.machines[idx][field] = val;
+      renderAll();
+    }
+    function addMachine() {
+      state.machines.push({ model: "Nuova Unità / Componente", serial: "" });
+      renderAll();
+    }
+    function removeMachine(idx) {
+      state.machines.splice(idx, 1);
+      renderAll();
+    }
+    function editWork(idx, val) {
+      state.works[idx] = val;
+      renderAll();
+    }
+    function editOptionPrice(idx, val) {
+      state.options[idx].price = Number(val) || 0;
+      renderAll();
+    }
+
+    // Azioni Cliente & Editor
+    function selectTier(key) {
+      state.selectedTier = key;
+      renderAll();
+    }
+    function toggleOption(idx) {
+      state.options[idx].selected = !state.options[idx].selected;
+      renderAll();
+    }
+
+    function setClientMode(enable) {
+      isClientMode = enable;
+      document.body.classList.toggle('client-mode', enable);
+      document.getElementById('badgeMode').textContent = enable ? 'Vista Cliente' : 'Editor';
+      document.getElementById('btnExitClient').style.display = enable ? 'inline-block' : 'none';
+      renderAll();
+    }
+
+    function copyField(id) {
+      const el = document.getElementById(id);
+      el.select();
+      navigator.clipboard?.writeText(el.value);
+      document.getElementById('statusMsg').textContent = 'Link copiato negli appunti.';
+    }
+
+    function copyClientLink() {
+      copyField('urlClient');
+    }
+
+    // Gestione Canvas Firma
+    const canvas = document.getElementById('sigCanvas');
+    const ctx = canvas.getContext('2d');
+    let drawing = false;
+
+    function getPos(e) {
+      const rect = canvas.getBoundingClientRect();
+      const touch = e.touches ? e.touches[0] : e;
+      return {
+        x: (touch.clientX - rect.left) * (canvas.width / rect.width),
+        y: (touch.clientY - rect.top) * (canvas.height / rect.height)
+      };
+    }
+
+    function startDraw(e) {
+      drawing = true;
+      hasSigned = true;
+      document.getElementById('sigHint').style.display = 'none';
+      const p = getPos(e);
+      ctx.beginPath();
+      ctx.moveTo(p.x, p.y);
+      ctx.lineWidth = 2.4;
+      ctx.lineCap = 'round';
+      ctx.strokeStyle = '#0f172a';
+    }
+    function moveDraw(e) {
+      if (!drawing) return;
+      e.preventDefault();
+      const p = getPos(e);
+      ctx.lineTo(p.x, p.y);
+      ctx.stroke();
+    }
+    function endDraw() { drawing = false; }
+
+    canvas.addEventListener('mousedown', startDraw);
+    canvas.addEventListener('mousemove', moveDraw);
+    window.addEventListener('mouseup', endDraw);
+    canvas.addEventListener('touchstart', startDraw, { passive: false });
+    canvas.addEventListener('touchmove', moveDraw, { passive: false });
+    canvas.addEventListener('touchend', endDraw);
+
+    function clearSignature() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      hasSigned = false;
+      document.getElementById('sigHint').style.display = 'block';
+    }
+
+    // Accettazione Preventivo -> Webhook + Mailto Info@impiantimarras.it + Stampa PDF
+    async function acceptQuote() {
+      if (!hasSigned) {
+        alert('Per favore apponi la tua firma nel riquadro prima di accettare il preventivo.');
+        return;
+      }
+
+      const nums = computeNumbers();
+      const tierNames = { base: 'Pacchetto Base', popular: 'Pacchetto Più Scelto', pro: 'Pacchetto PRO' };
+      const chosenOpts = state.options
+        .filter(o => isOptionIncludedInTier(o.id, state.selectedTier) || o.selected)
+        .map(o => o.title);
+      const notes = document.getElementById('clientNotes').value.trim();
+
+      const payload = {
+        accepted_at: new Date().toISOString(),
+        quoteId: state.quoteId,
+        clientName: state.clientName,
+        clientEmail: state.clientEmail,
+        siteAddress: state.siteAddress,
+        selectedTier: tierNames[state.selectedTier],
+        selectedOptions: chosenOpts,
+        totals: nums,
+        clientNotes: notes,
+        signatureDataUrl: canvas.toDataURL('image/png')
+      };
+
+      if (state.webhookUrl) {
+        try {
+          await fetch(state.webhookUrl, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+        } catch (err) {}
+      }
+
+      const subject = encodeURIComponent(`ACCETTAZIONE PREVENTIVO ${state.quoteId} - ${state.clientName}`);
+      const body = encodeURIComponent(
+`Buongiorno Impianti Marras,
+
+confermo l'accettazione del preventivo ${state.quoteId} firmato digitalmente.
+
+• Cliente: ${state.clientName} (${state.clientEmail} - ${state.clientPhone})
+• Indirizzo installazione: ${state.siteAddress}
+• Formula scelta: ${tierNames[state.selectedTier]}
+• Optional inclusi/scelti: ${chosenOpts.length ? chosenOpts.join(', ') : 'Nessuno'}
+• Totale Offerta (IVA 10% incl.): ${eur(nums.gross)}
+• Acconto 50%: ${eur(nums.gross * 0.5)} | Saldo 50%: ${eur(nums.gross * 0.5)}
+${notes ? `• Note cliente: ${notes}\n` : ''}
+Allego alla presente la copia PDF del preventivo firmato.
+
+Cordiali saluti,
+${state.clientName}`
+      );
+
+      document.getElementById('statusMsg').textContent = 'Preventivo accettato! Salva il PDF e invia l\'email precompilata a Info@impiantimarras.it.';
+
+      // Apri stampa PDF e client email
+      setTimeout(() => {
+        window.print();
+        location.href = `mailto:${TARGET_EMAIL}?subject=${subject}&body=${body}`;
+      }, 300);
+    }
+
+    setClientMode(isClientMode);
+  </script>
+</body>
+</html>
